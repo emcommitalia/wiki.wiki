@@ -1,5 +1,3 @@
-[Home](Home) 
-
-[Introduzione](Introduzione)
-
-[Architettura](Architettura)
+* [Home](Home)
+* [Introduzione](Introduzione)
+* [Architettura](Architettura)
