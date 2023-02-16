@@ -1,3 +1,0 @@
-
-
-Descrivere il progetto
