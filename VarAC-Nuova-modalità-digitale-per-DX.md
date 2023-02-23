@@ -60,3 +60,33 @@ Attraverso il modem VARA e il suo protocollo ARQ, tra Irad e José Alberto, sono
 ## I vantaggi di VarAC con VARA 
 
 Passiamo ad enumerare le capacità congiunte di questi due software combinati e cercherò di spiegarli qui uno per uno, ma temo che questo elenco non sarà all'altezza una volta pubblicato, perché Irad, 4Z1AC, distaccato di José Alberto, aggiunge ogni mese nuove idee e funzionalità al programma, quindi è molto probabile che, quando leggi questo articolo, ne abbia già aggiunte altre che gli sono venute in mente. Rivediamo i più importanti, alcuni dei quali sono derivati dalla figura 3, che mostra la pagina di configurazione dell'apparecchiatura e le sue opzioni che sono dettagliate di seguito.
+
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/fig-3.jpg)
+
+**Figura 3. Attrezzatura e configurazione VARA**
+
+
+## 1. ARQ con affidabilità al 100% 
+
+Lo scambio di testi viene effettuato con la sua integrità garantita, anche con rapporti S/N fino a -20 dB, una misura ottenuta da VARA confrontando il livello del segnale con il livello di rumore medio nella larghezza di banda di 500 Hz. Ciò equivale a moltiplicare il nostro EIRP per 100 volte. Come se invece di 10 W avessimo 1 kW e, se i nostri apparati permettessero la trasmissione con 50 W discontinui in digitale, sarebbe come se avessimo una potenza di 5 kW, e questo senza tener conto del guadagno di tale un'antenna semplice come un dipolo a semionda orizzontale o una V rovesciata, che aggiungono tra 5 e 6 dB a causa dell'effetto di riflessione dell'onda in un terreno, indipendentemente dalla sua conducibilità
+
+
+## 2. Superiori velocità di scambio 
+
+Il progressivo aumento delle velocità di scambio con VARA, ad oggi non superato da nessun altro modem, è automatico se le condizioni di propagazione raggiungono rapporti S/N maggiori di 0 dBm, attraverso lo speed scaling di VARA, che aumenta e diminuisce lo scambio velocità quando le condizioni lo consentono, anche se ciò si verifica solo se ti sei registrato e hai pagato per il programma. Altrimenti, ti lascia limitato a una terza velocità massima, anche se sufficiente e tutto
+
+
+
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/fig-4.jpg)
+
+**Figura  4.  Velocità  VARA  HF**
+
+È pienamente operativo effettuare una chat da tastiera a tastiera, anche se non è altamente consigliabile utilizzarla per lo scambio di qualsiasi file, il cui invio completo risulterebbe troppo lento (figura 4).
+Per lo scambio di file, anche se si vuole raggiungere una velocità maggiore, VarAC consente anche di aumentare la larghezza predefinita del modem VARA (figura 5a) da 500 Hz a 2.300 Hz (la larghezza originale di VARA su HF), in modo da aumentare ulteriormente più la velocità con una buona propagazione, ma questa modifica non è consentita dal VarAC sulle frequenze preselezionate (figura 5b) e il programma richiede che venga effettuata su altre frequenze diverse.
+
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/fig-5a-5b.jpg)
+
+**Figura 5a. Cambio velocità _ _ _ _ _ _ _ _ _ _ _ _ Figura 5b. Frequenze preselezionate**
