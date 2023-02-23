@@ -1,3 +1,5 @@
 * [Home](Home)
 * [Tecnologia Standard](Tecnologia-standard)
 * [Frequenze Operative](Frequenze-Operative)
+* [Digipeater Strategici](Digipeater-Strategici)
+* [Servizi Offerti](Servizi-Offerti)
