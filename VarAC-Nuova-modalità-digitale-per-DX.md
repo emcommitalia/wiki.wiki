@@ -7,17 +7,19 @@ http://radioaficion.biz
 
 
 
-## # Prima era VARA CHAT
+## Prima era VARA CHAT
 
 Forse ricorderete, soprattutto se l'avete mai provata, che José Alberto Nieto Ros, EA5HVK, progettò, giusto un paio di anni fa, una nuova modalità di comunicazione digitale (figure 1a e 1b), con la quale chiamò VARA CHAT (vedi la rivista Radio Amateurs di maggio 2020) basata sul suo modem VARA, che incorpora il controllo degli errori ARQ, consentendo il dialogo da tastiera a tastiera, nonché lo scambio di file su HF (e VHF con VARA FM) di
 qualsiasi dimensione senza errori , grazie ad un collegamento ARQ, simile, ma molto migliore, a quello eseguito dalla modalità A
 
 
 
-Figura 1a e 1b ROD CHAT di EA5HVK
+![](https://github.com/emcommitalia/wiki/blob/main/images/fig-1a-1b.jpg)
+
+**Figura 1a e 1b ROD CHAT di EA5HVK**
 
 
-## # ARQ (Richiesta di ripetizione automatica) 
+## ARQ (Richiesta di ripetizione automatica) 
 
 Il collegamento ARQ (ripetizione automatica su richiesta) è un modo in cui ogni pacchetto di dati porta alcune cifre aggiuntive per il controllo degli errori ( tipo checksum o simili), in modo che con esse venga verificata la perfetta integrità del pacchetto alla ricezione, un fatto che il destinatario dà atto emettendo una risposta ACK (Acknowledgement) . In caso contrario, se viene rilevato un errore, il destinatario emette una risposta NACK (Riconoscimento negativo) e il pacchetto viene rifiutato, richiedendone quindi la ripetizione e questo processo viene ripetuto tutte le volte che è
 necessario, fino a quando non viene raggiunta l'accuratezza del pacchetto. . In questa modalità, ciò che prevale è l'accuratezza sulla velocità, qualcosa di essenziale quando si invia qualsiasi file di dati
@@ -39,6 +41,9 @@ La nuova modalità VarAC da tastiera a tastiera (figura 2) è un'eccellente comb
 
 Irad ha aggiunto innumerevoli dettagli operativi che ne fanno una nuova modalità più completa per gli appassionati dello scambio da tastiera a tastiera, che sfrutta le straordinarie capacità di comunicazione al di sotto del rumore del modem VARA (che si avvia e si arresta automaticamente), che lo rende la soluzione perfetta per i contatti DX da tastiera a tastiera e per le comunicazioni di emergenza.
 
-Figura 2 Schermata principale del programma VaRAC
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/fig-2.jpg)
+
+**Figura 2 Schermata principale del programma VaRAC**
 
 
