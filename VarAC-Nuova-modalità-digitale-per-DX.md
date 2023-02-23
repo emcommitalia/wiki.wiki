@@ -14,6 +14,10 @@ qualsiasi dimensione senza errori , grazie ad un collegamento ARQ, simile, ma mo
 
 
 
+3. La modalità QSY dopo CQ 
+ARQ richiede un canale dedicato per lo scambio di testo e file, quindi deve monopolizzare una frequenza, ma la sua larghezza di banda di soli 500 Hz lo rende ideale per lavorare con filtri 500. -600 Hz. Irad ha previsto nella sua programma l'utilizzo di una frequenza di chiamata CQ preselezionata per ogni banda (figura 5b), ma forza la risposta da ricevere su una frequenza diversa per effettuare il QSO, che lascia sempre libera la frequenza predefinita per i beacon e il chiamata CQ generale (vedi figura 6).
+Prima di chiamare CQ, è necessario scegliere preventivamente un altro canale da una lista di canali adiacenti preselezionati, dove d'ora in poi verranno ricevute le eventuali richieste di connessione da tastiera a tastiera. Questi altri canali, al di sopra e al di sotto della frequenza CQ, sono distanti 750 Hz l'uno dall'altro, quindi i filtri da 500-600 Hz consentono di rimuovere comodamente le trasmissioni sui canali vicini. Con ciò si ottiene che in soli 10 kHz almeno una dozzina di QSO simultanei rientrano in questa modalità.
+
 ![](https://github.com/emcommitalia/wiki/blob/main/images/fig-1a-1b.jpg)
 
 **Figura 1a e 1b ROD CHAT di EA5HVK**
@@ -90,3 +94,19 @@ Per lo scambio di file, anche se si vuole raggiungere una velocità maggiore, Va
 ![](https://github.com/emcommitalia/wiki/blob/main/images/fig-5a-5b.jpg)
 
 **Figura 5a. Cambio velocità _ _ _ _ _ _ _ _ _ _ _ _ Figura 5b. Frequenze preselezionate**
+
+
+## 3. La modalità QSY dopo CQ 
+ARQ richiede un canale dedicato per lo scambio di testo e file, quindi deve monopolizzare una frequenza, ma la sua larghezza di banda di soli 500 Hz lo rende ideale per lavorare con filtri 500. -600 Hz. Irad ha previsto nella sua programma l'utilizzo di una frequenza di chiamata CQ preselezionata per ogni banda (figura 5b), ma forza la risposta da ricevere su una frequenza diversa per effettuare il QSO, che lascia sempre libera la frequenza predefinita per i beacon e il chiamata CQ generale (vedi figura 6).
+
+Prima di chiamare CQ, è necessario scegliere preventivamente un altro canale da una lista di canali adiacenti preselezionati, dove d'ora in poi verranno ricevute le eventuali richieste di connessione da tastiera a tastiera. Questi altri canali, al di sopra e al di sotto della frequenza CQ, sono distanti 750 Hz l'uno dall'altro, quindi i filtri da 500-600 Hz consentono di rimuovere comodamente le trasmissioni sui canali vicini. Con ciò si ottiene che in soli 10 kHz almeno una dozzina di QSO simultanei rientrano in questa modalità.
+
+
+## 4.Messaggi preregistrati
+
+Naturalmente è prevista l'emissione di messaggi preregistrati (figura 7), i consueti scambi di nome, posizione e localizzatore QTH, nonché la descrizione del nostro equipaggiamento, potenza e antenna, e i saluti , messaggi che vengono scelti da un menu a discesa con l'elenco dei messaggi già predefiniti, in cui consente anche l'aggiunta di alcuni emoji molto semplici.
+
+## 5. Messaggistica assente 
+
+Ha anche la possibilità di lasciare messaggi alle postazioni con operatore in quel momento assente (figura 8), perché l'operatore si è momentaneamente allontanato dalla tastiera, anche se bisogna tener conto che le postazioni solitamente trascurate nel nostro Paese, in ottemperanza alle normative vigenti, sono autorizzate solo alle postazioni collettive delle associazioni.
+
