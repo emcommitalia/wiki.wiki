@@ -120,7 +120,7 @@ Ha anche la possibilità di lasciare messaggi alle postazioni con operatore in q
 
 
 
-https://github.com/emcommitalia/wiki/blob/main/images/fig-7.jpg
+![](https://github.com/emcommitalia/wiki/blob/main/images/fig-7.jpg)
 
 **Figura 7. Messaggi predefiniti**
 
@@ -132,4 +132,42 @@ https://github.com/emcommitalia/wiki/blob/main/images/fig-7.jpg
 **Figura 8. Messaggi per operatore assente da tastiera**
 
 
+L'operatore si è momentaneamente allontanato dalla tastiera, anche se bisogna tener conto che le postazioni solitamente trascurate nel nostro Paese, in ottemperanza alle normative vigenti, sono autorizzate solo alle postazioni collettive delle associazioni.
 
+
+## 6. Beacon (baliza) e “Broadcast”
+
+L'emissione di un beacon temporizzato (Beacon) ogni 15 o più minuti indica la nostra presenza alle postazioni di ascolto, generalmente aperte alla ricezione di messaggi, e le vedremo elencate in un'altra lista oltre a quelle che hanno chiamato CQ. Ha anche la possibilità di inviare messaggi "Broadcast" di informazioni non collegati a tutte le stazioni non attive, ma ascoltando il canale centrale di chiamate CQ e beacon, qualcosa come un APRS, ma con VARA, cioè vengono inviati " non connesso”, che equivarrebbero ai messaggi TCP/IP UDP (figura 9).
+
+
+
+## 7. Ritrasmissione  dei  messaggi  (RELAY)
+
+E'  consentito  l'utilizzo  di  altre  stazioni  come  depositarie  di  messaggi destinati  a  stazioni  terze  e  che  verranno  successivamente  ritrasmessi automaticamente  alla  stazione  ricevente,  quando  il  suo  nominativo compare  sui  beacon  (Beacon)  ascoltati  sulla  frequenza  centrale  di  CQ. Non  l'ho  ancora  provato,  quindi  per  ora  mi  limito  a  commentarlo  come una  nuova  opzione  aggiuntiva,  anche  se  non  ho  appena  visto  le  sue possibili  applicazioni.
+
+
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/fig-9.jpg)
+
+**Figura 9. Messaggio trasmesso a tutti**
+
+
+## 8. Registrazione automatica (Log) in un file ADIF 
+
+Come per il WSJT-X, ha un log automatico di ogni QSO in cui sono stati completati i consueti scambi di nominativi e controlli tra le due stazioni, un file che è conforme all'ADIF standard e che possono essere inviate in blocco al nostro normale programma di QSL via internet (figura 10).
+
+
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/fig-10.jpg)
+
+**Figura  10.  Log  interno  in  formato  ADIF**
+
+
+## 9. Inserimento automatico in altri Log
+
+Consente inoltre l'inserimento automatico del log nei programmi di anagrafica più utilizzati, e che venga inviato internamente al nostro abituale programma di anagrafica, se sono state compilate le apposite caselle (figura 11) da molto lunga lista piena dei soliti log.
+
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/fig-11.jpg)
+
+**Figura 11. Trasferimento automatico al programma di registrazione**
