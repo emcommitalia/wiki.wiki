@@ -1,5 +1,5 @@
 * [Home](Home)
-* [VarAC: Nuova modalità digitale per DX](VarAC:-Nuova-modalità-digitale-per-DX)
+* [VarAC: Nuova modalità digitale per DX](VarAC-Nuova-modalità-digitale-per-DX)
 * [Tecnologia Standard](Tecnologia-standard)
 * [Frequenze Operative](Frequenze-Operative)
 * [Digipeater Strategici](Digipeater-Strategici)
