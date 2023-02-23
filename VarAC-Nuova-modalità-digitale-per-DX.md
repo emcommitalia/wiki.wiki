@@ -171,3 +171,41 @@ Consente inoltre l'inserimento automatico del log nei programmi di anagrafica pi
 ![](https://github.com/emcommitalia/wiki/blob/main/images/fig-11.jpg)
 
 **Figura 11. Trasferimento automatico al programma di registrazione**
+
+
+
+## 10. Accesso al PSKReporter 
+
+È previsto anche l'invio automatico dell'elenco delle stazioni ricevute con il loro S/N al PSKReporter (vedi riga inferiore della figura 11), per l'accesso diretto alla mappa Irad ha previsto un pulsante con il quale potranno vedere immediatamente tutte le stazioni operative in quel momento con VarAC (figura 12) in tutte o in ognuna delle bande, ed il S/N con cui ci hanno ricevuto nel periodo di tempo prescelto. Qualcosa di molto interessante e che mi ha permesso di contemplare con stupore in diverse occasioni che i miei segnali sono stati ricevuti in Nuova Zelanda e in Australia, dove alcune stazioni erano operative.
+
+
+## 11. Informazioni automatiche ai cluster 
+
+Le grandi caratteristiche del modem VARA rendono molto facile lavorare DX, grazie alla sua sensibilità di -20 dB di S/N, molto simile all'FT8 (che dicono raggiunga i -26 dB, ma che non ho mai visto andare oltre i -21 dB), che permettono di andare molto lontano (ricordiamo che +20 dB di guadagno equivalgono a W x 100), quindi alla sua straordinaria portata, Irad ha aggiunto anche la possibilità di invio automatico di tutte le stazioni ascoltate al nostro cluster preferito per lavorarle come DX.
+
+
+## 12. Modem VARA FM
+
+Abbiamo parlato finora di HF, ma non abbiamo detto che in VarAC puoi anche sostituire il modem VARA HF con l'altro modem VARA FM di EA5HVK, e che hai due opzioni: modalità FM NARROW normale e FM WIDE, anche se non tutte le apparecchiature FM sono in grado di gestire quest'ultimo, perché devono avere specificamente questa opzione di uscita diretta del discriminatore per una risposta audio piatta, che era già utilizzata per il packet radio a 9600 baud. Quindi anche il VarAC può eseguire l'inscambio di file a velocità molto più elevate su VHF e UHF (figura 13) a una distanza di decine di chilometri, anche tramite ripetitori (opzione di VARA FM).
+
+
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/fig-12.jpg)
+
+**Figura 12. Stazioni che operano in VarAC in PSKReporter**
+
+
+
+
+## 13. CAT diretto e tramite Omnirig 
+
+Infine, ti informo che ora le ultime versioni di VarAC contengono già il controllo CAT diretto aggiornato per la maggior parte delle apparecchiature esistenti sul mercato, ma sin dal suo inizio, quando non tutte erano ancora disponibili., Irad gli ha fornito la possibilità di utilizzare un programma intermediario, chiamato Omnirig (già citato sulla rivista di aprile-2019 nell'articolo su CATSync), che mantiene sempre aggiornato il proprio database
+
+
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/fig-13.jpg)
+
+**Figura 13. Velocità ottenute con VARA FM NARROW e FM WIDE**
+
+con i comandi CAT di tutte le apparecchiature in commercio. Il punto è che, se la tua attrezzatura è nuovissima e non è ancora entrata nella lista attuale, se attivi l'Omnirig, ci pensa lo stesso VarAC ad avviarla e a chiudere il programma Omnirig, che farà da intermediario, inviando il corretto comandi al tuo nuovo equipaggiamento eventualmente già incluso.
+E temo di dover tralasciare qualche altro dettaglio, perché ce ne sono alcuni, non perché non mi sembrino notevoli, ma perché questo articolo mi sta prendendo troppo tempo. Inoltre, sicuramente Irad ci sorprenderà con nuovi contributi e dettagli molto creativi aggiunti a questo programma di chat da tastiera a tastiera, perfetto per coloro che non sono collezionisti di QSO, quindi questo articolo sarà presto obsoleto. Spero di non sbagliare nel pensare che diventerà molto popolare, perché mi sembra il più adatto per comunicazioni di emergenza e DX da tastiera a tastiera, anche se quest'ultimo solo la pratica lo dimostrerà.
