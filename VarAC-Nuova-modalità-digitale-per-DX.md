@@ -46,4 +46,17 @@ Irad ha aggiunto innumerevoli dettagli operativi che ne fanno una nuova modalit�
 
 **Figura 2 Schermata principale del programma VaRAC**
 
+Per fare un esempio: ho verificato che, grazie al modem VARA, la modalità VarAC ci permette di eguagliare e persino superare i benefici forniti dalla ormai poco utilizzata modalità HF ROS con banda 2300 Hz (quella che ci hanno dato i nordamericani nella loro lista nera con alcuni strani argomenti tecnici falsi, totalmente spuri), fin da VarAC e VARA.
 
+A 500 Hz sono riuscito a completare i contatti con rapporti segnale/rumore (S/N) fino a -20 dB.
+E fa tutto questo con una larghezza di banda notevolmente ridotta di 500 Hz, inclusa anche EA5HVK, nel suo modem VARA, su richiesta degli operatori nordamericani che non erano autorizzati in alcuni stati ad utilizzare larghezze superiori a 500 Hz nei segmenti di banda riservati alle comunicazioni digitali.
+
+
+## Più scambio che con FT8 
+
+Attraverso il modem VARA e il suo protocollo ARQ, tra Irad e José Alberto, sono riusciti tra loro due a rendere i QSO da tastiera a tastiera molto piacevoli e piacevoli, oltre a consentire contatti DX inimmaginabili, paragonabili a quelli ottenuti con FT8, ma con un contenuto meno meccanico e più umano, molto più adatto a tutti quelli di noi che amano scambiare qualcosa di più del elementare QSO FT8 e preferiscono la qualità del contenuto di un  buon contatto, al mero collezionismo .
+
+
+## I vantaggi di VarAC con VARA 
+
+Passiamo ad enumerare le capacità congiunte di questi due software combinati e cercherò di spiegarli qui uno per uno, ma temo che questo elenco non sarà all'altezza una volta pubblicato, perché Irad, 4Z1AC, distaccato di José Alberto, aggiunge ogni mese nuove idee e funzionalità al programma, quindi è molto probabile che, quando leggi questo articolo, ne abbia già aggiunte altre che gli sono venute in mente. Rivediamo i più importanti, alcuni dei quali sono derivati dalla figura 3, che mostra la pagina di configurazione dell'apparecchiatura e le sue opzioni che sono dettagliate di seguito.
