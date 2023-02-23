@@ -1,3 +1,4 @@
+Torna a  [www.emcomm.it](https://www.emcomm.it/)
 
 
 Per la conformazione orografica del territorio si rende necessario studiare le postazioni in collina che possano garantire tratte radio più lunghe grazie alla funzionalità “digipeater” del modem VARA. 
