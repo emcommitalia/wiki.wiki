@@ -110,3 +110,26 @@ Naturalmente è prevista l'emissione di messaggi preregistrati (figura 7), i con
 
 Ha anche la possibilità di lasciare messaggi alle postazioni con operatore in quel momento assente (figura 8), perché l'operatore si è momentaneamente allontanato dalla tastiera, anche se bisogna tener conto che le postazioni solitamente trascurate nel nostro Paese, in ottemperanza alle normative vigenti, sono autorizzate solo alle postazioni collettive delle associazioni.
 
+
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/fig-6.jpg)
+
+**Figura 6. Scegli un'altra frequenza per le risposte a CQ**
+
+
+
+
+
+https://github.com/emcommitalia/wiki/blob/main/images/fig-7.jpg
+
+**Figura 7. Messaggi predefiniti**
+
+
+
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/fig-8.jpg)
+
+**Figura 8. Messaggi per operatore assente da tastiera**
+
+
+
