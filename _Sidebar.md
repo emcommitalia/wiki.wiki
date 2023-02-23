@@ -1,3 +1,3 @@
 * [Home](Home)
-* [Tecnologia standard](Tecnologia-standard)
-* [Architettura](Architettura)
+* [Tecnologia Standard](Tecnologia-standard)
+* [Frequenze Operative](Frequenze-Operative)
