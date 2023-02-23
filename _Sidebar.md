@@ -1,3 +1,3 @@
 * [Home](Home)
-* [Introduzione](Introduzione)
+* [Tecnologia standard](Tecnologia-standard)
 * [Architettura](Architettura)
