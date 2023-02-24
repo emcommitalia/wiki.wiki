@@ -1,6 +1,6 @@
 * [Home](Home)
 * [VarAC: Nuova modalità digitale per DX](VarAC-Nuova-modalità-digitale-per-DX)
-* [Guida Rapida VARA HF 4.3](VarAC-Nuova-modalità-digitale-per-DX)
+* [Guida Rapida VARA HF 4.3](GUIDA-RAPIDA-VARA-HF-4.3)
 * [Tecnologia Standard](Tecnologia-standard)
 * [Frequenze Operative](Frequenze-Operative)
 * [Digipeater Strategici](Digipeater-Strategici)
