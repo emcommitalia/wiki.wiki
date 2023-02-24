@@ -12,12 +12,6 @@ http://radioaficion.biz
 Forse ricorderete, soprattutto se l'avete mai provata, che José Alberto Nieto Ros, EA5HVK, progettò, giusto un paio di anni fa, una nuova modalità di comunicazione digitale (figure 1a e 1b), con la quale chiamò VARA CHAT (vedi la rivista Radio Amateurs di maggio 2020) basata sul suo modem VARA, che incorpora il controllo degli errori ARQ, consentendo il dialogo da tastiera a tastiera, nonché lo scambio di file su HF (e VHF con VARA FM) di
 qualsiasi dimensione senza errori , grazie ad un collegamento ARQ, simile, ma molto migliore, a quello eseguito dalla modalità A
 
-
-
-3. La modalità QSY dopo CQ 
-ARQ richiede un canale dedicato per lo scambio di testo e file, quindi deve monopolizzare una frequenza, ma la sua larghezza di banda di soli 500 Hz lo rende ideale per lavorare con filtri 500. -600 Hz. Irad ha previsto nella sua programma l'utilizzo di una frequenza di chiamata CQ preselezionata per ogni banda (figura 5b), ma forza la risposta da ricevere su una frequenza diversa per effettuare il QSO, che lascia sempre libera la frequenza predefinita per i beacon e il chiamata CQ generale (vedi figura 6).
-Prima di chiamare CQ, è necessario scegliere preventivamente un altro canale da una lista di canali adiacenti preselezionati, dove d'ora in poi verranno ricevute le eventuali richieste di connessione da tastiera a tastiera. Questi altri canali, al di sopra e al di sotto della frequenza CQ, sono distanti 750 Hz l'uno dall'altro, quindi i filtri da 500-600 Hz consentono di rimuovere comodamente le trasmissioni sui canali vicini. Con ciò si ottiene che in soli 10 kHz almeno una dozzina di QSO simultanei rientrano in questa modalità.
-
 ![](https://github.com/emcommitalia/wiki/blob/main/images/fig-1a-1b.jpg)
 
 **Figura 1a e 1b ROD CHAT di EA5HVK**
