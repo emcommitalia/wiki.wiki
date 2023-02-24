@@ -61,7 +61,7 @@ Frequenza centrale = quadrante USB + 1500Hz
 
 
 
-## DIFENSORE PER FINESTRE
+## WINDOwS DEFENDER
 
 Alcuni antivirus, come Windows Defender, danno un falso positivo nel file VARA.exe, rimuovendo il file anche senza chiedertelo. Raccomando di aggiungere un'esclusione alla cartella C:\VARA.
 
@@ -73,7 +73,18 @@ _In Impostazioni di protezione da virus e minacce, seleziona Gestisci impostazio
 _Seleziona Aggiungi un'esclusione, quindi seleziona la cartella C:\VARA
 
 
-## WIN10 IMPOSTAZIONI DI ALIMENTAZIONE E SONNO
+## WIN10 IMPOSTAZIONI DI ALIMENTAZIONE E SLEEPING
 
 Per evitare un possibile blocco di VARA con Win10, vai su /Impostazioni/Sistema/Alimentazione e sospensione e imposta l'opzione Schermo e sospensione su "**MAI**".
 
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-07.jpg)
+
+
+
+
+## PULSANTE SINTONIZZAZIONE 
+
+Il pulsante TUNE riproduce un tono di prova, utile per le impostazioni di alimentazione/ALC. Utilizzando il dispositivo di scorrimento del livello dell'unità , è possibile regolare il livello dell'audio. Il tuo misuratore ALC dovrebbe essere circa 1/3 o 1/2 della scala.
+
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-08.jpg)
