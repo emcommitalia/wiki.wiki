@@ -207,5 +207,18 @@ ecc....
 
 ## Linux
 
-Per utilizzare VARA sotto Linux SO vai a questo link:
+Per utilizzare VARA sotto Linux SO vai a questo [link](http://k6eta.com/linux/installing-rms-express-on-linux-with-wine):
 
+Per utilizzare VARA in un Raspberry Pi con Win10 vai a questo [link](https://www.tomshardware.com/how-to/install-windows-10-raspberry-pi):
+
+Per maggiori informazioni, chiedi a Rafael PU2UIT, o Steve K6ETA
+rafael@riseup.net
+steve@sfischerdesign.com
+
+
+## SUPPORTO TECNICO
+
+Se hai problemi o dubbi con l'installazione, scrivi a nietoros@hotmail.com
+
+Jose, EA5HVK
+nietoros@hotmail.com
