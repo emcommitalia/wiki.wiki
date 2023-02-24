@@ -61,7 +61,7 @@ Frequenza centrale = quadrante USB + 1500Hz
 
 
 
-## WINDOwS DEFENDER
+## WINDOWS DEFENDER
 
 Alcuni antivirus, come Windows Defender, danno un falso positivo nel file VARA.exe, rimuovendo il file anche senza chiedertelo. Raccomando di aggiungere un'esclusione alla cartella C:\VARA.
 
