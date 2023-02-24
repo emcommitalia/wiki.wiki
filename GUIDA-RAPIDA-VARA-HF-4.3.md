@@ -180,3 +180,32 @@ Controllo DAX
 
 
 
+## PowerSDR
+
+Per ridurre la latenza, imposta la dimensione del buffer DSP su 512.
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-18.jpg)
+
+
+
+
+## APPLICAZIONI VARA
+
+Attualmente, VARA è stato incorporato in BPQ32, RMS express, RMS Trimode, RMS packet, VARA Chat, VARA Terminal e vARIM. La comunicazione tra VARA e
+queste applicazioni esterne avviene tramite due porte TCP (8300, 8301 di default).
+
+Ti consiglio di creare una cartella VARA diversa per ogni applicazione, utilizzando diverse porte TCP.
+
+Ad esempio:
+Winlink Express C:\VARA (TCP 8300-8301)
+Chat VARA C:\VARA2 (TCP 8310-8311)
+VARA Terminale C:\VARA3 (TCP 8320-8321)
+ecc....
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-19.jpg)
+
+
+## Linux
+
+Per utilizzare VARA sotto Linux SO vai a questo link:
+
