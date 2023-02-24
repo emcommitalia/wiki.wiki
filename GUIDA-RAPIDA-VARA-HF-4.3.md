@@ -50,3 +50,30 @@ Nel caso di VARA HF Tactical, è necessario aprire il filtro TX da 100-2900 Hz. 
 
 ![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-05.jpg)
 
+
+
+
+## FREQUENZA CENTRO VARA GATEWAYS
+
+Frequenza centrale = quadrante USB + 1500Hz
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-06.jpg)
+
+
+
+## DIFENSORE PER FINESTRE
+
+Alcuni antivirus, come Windows Defender, danno un falso positivo nel file VARA.exe, rimuovendo il file anche senza chiedertelo. Raccomando di aggiungere un'esclusione alla cartella C:\VARA.
+
+_Come aggiungere un'esclusione alla sicurezza di Windows:_
+_Vai su Start > Impostazioni > Aggiornamento e sicurezza > Sicurezza di Windows > Protezione da virus e thread._
+
+_In Impostazioni di protezione da virus e minacce, seleziona Gestisci impostazioni, quindi in Esclusioni, seleziona Aggiungi o rimuovi esclusioni._
+
+_Seleziona Aggiungi un'esclusione, quindi seleziona la cartella C:\VARA
+
+
+## WIN10 IMPOSTAZIONI DI ALIMENTAZIONE E SONNO
+
+
+
