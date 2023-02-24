@@ -88,3 +88,65 @@ Il pulsante TUNE riproduce un tono di prova, utile per le impostazioni di alimen
 
 
 ![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-08.jpg)
+
+
+
+
+## MISURATORE VU
+
+Il misuratore VU misura il livello audio in ingresso nella scheda audio. **Evita la zona rossa.**
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-09.jpg)
+
+
+Per regolare il livello dell'audio RX, utilizzare il dispositivo di scorrimento dell'audio di registrazione di Windows (RecordingProperties).
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-10.jpg)
+
+
+**Opzioni di configurazione**
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-11.jpg)
+
+
+
+**Consenti a VARA di controllare gli aggiornamenti via Internet**
+
+VARA si collegherà con un server VARA per verificare se è disponibile una nuova versione.
+
+
+**Accetta collegamenti a 500 Hz**
+ 
+I tuoi VARA Gateway accettano anche connessioni in entrata su VARA HF 500 se la tua stazione non ha selezionato la modalità 500. Consiglio di disabilitare questa opzione, poiché la modalità 500Hz è più lenta delle modalità Wide.
+
+
+**Miglioramento del sintonizzatore**
+
+Seleziona Tuner enhancement nel tuo VARA HF Gateway solo se hai problemi con le tue bande di scansione ATU. Questa opzione richiede 2 ulteriori tentativi da parte degli utenti client.
+
+
+**ID CW**
+
+Per le chiamate USA, l'ID CW è forzato. Il resto del mondo può abilitarlo/disabilitarlo
+
+
+**PTT scheda RA**
+
+Selezionare RA Board PTT se si utilizza un'interfaccia RA-Board con VARA HF.
+Quindi, in Winlink Express Port PTT selezionare "Esterno"
+
+
+## SmartSDR
+
+Una caratteristica dei ricetrasmettitori SDR è l'elevata latenza causata dai VAC (cavi audio virtuali).
+Questa latenza è di circa 470 ms come minimo. In caso di connessione tra due SDR la latenza è doppia: 2x470=940ms minimo.
+
+Per EMMCOM, consiglio di utilizzare radio convenzionali (latenza 0), per avere prestazioni di throughput migliori.
+
+VARA supporta un singolo SDR connesso a una stazione radio convenzionale, ma non supporta il collegamento tra due SDR.
+
+Ecco una configurazione tipica per gli SDR:
+
+In Filters Option impostare Digital a sinistra (latenza minima)
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-12.jpg)
