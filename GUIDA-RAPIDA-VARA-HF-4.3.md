@@ -150,3 +150,33 @@ Ecco una configurazione tipica per gli SDR:
 In Filters Option impostare Digital a sinistra (latenza minima)
 
 ![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-12.jpg)
+
+
+Selezionare DIGU e banda larga 3.0K :
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-13.jpg)
+
+
+Configurazione della configurazione della radio Winlink:
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-14.jpg)
+
+
+Porta CAT:
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-15.jpg)
+
+
+Menu VARA Soundcard: (usa il cursore Drive Level per regolare l'ALC)
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-16.jpg)
+
+
+Controllo DAX
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-17.jpg)
+
+
+
+
+
