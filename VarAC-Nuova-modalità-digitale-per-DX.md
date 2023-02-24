@@ -10,7 +10,7 @@ http://radioaficion.biz
 ## Prima era VARA CHAT
 
 Forse ricorderete, soprattutto se l'avete mai provata, che José Alberto Nieto Ros, EA5HVK, progettò, giusto un paio di anni fa, una nuova modalità di comunicazione digitale (figure 1a e 1b), con la quale chiamò VARA CHAT (vedi la rivista Radio Amateurs di maggio 2020) basata sul suo modem VARA, che incorpora il controllo degli errori ARQ, consentendo il dialogo da tastiera a tastiera, nonché lo scambio di file su HF (e VHF con VARA FM) di
-qualsiasi dimensione senza errori , grazie ad un collegamento ARQ, simile, ma molto migliore, a quello eseguito dalla modalità A
+qualsiasi dimensione senza errori , grazie ad un collegamento ARQ, simile, ma molto migliore, a quello eseguito dalla modalità AMTOR di emergenza PACTOR.
 
 ![](https://github.com/emcommitalia/wiki/blob/main/images/fig-1a-1b.jpg)
 
