@@ -33,4 +33,20 @@ VARA HF Standard è compatibile con tutti gli impianti Ham Radio HF
 **VARA HF Narrow** è stato progettato per le bande limitate a 500Hz
 
 
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-03.jpg)
+
+
+
+## IMPOSTAZIONI RIG
+
+Filtri aperti da 0-3000Hz, anche nel caso di VARA 500. VARA utilizza un filtro interno specifico per VARA 2300 o 500, non visibile nella cascata.
+
+Nella cascata, il segnale VARA copre lo spazio tra le linee rosse, quindi idealmente il filtro del tuo rig dovrebbe superare questa soglia, come in questa immagine:
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-04.jpg)
+
+
+Nel caso di VARA HF Tactical, è necessario aprire il filtro TX da 100-2900 Hz. Questo è possibile solo nell'Icom IC-7300.
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/UG43-05.jpg)
 
