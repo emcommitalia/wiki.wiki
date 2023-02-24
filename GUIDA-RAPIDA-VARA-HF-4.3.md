@@ -75,5 +75,5 @@ _Seleziona Aggiungi un'esclusione, quindi seleziona la cartella C:\VARA
 
 ## WIN10 IMPOSTAZIONI DI ALIMENTAZIONE E SONNO
 
-
+Per evitare un possibile blocco di VARA con Win10, vai su /Impostazioni/Sistema/Alimentazione e sospensione e imposta l'opzione Schermo e sospensione su "**MAI**".
 
