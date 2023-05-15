@@ -5,3 +5,4 @@
 * [Frequenze Operative](Frequenze-Operative)
 * [Digipeater Strategici](Digipeater-Strategici)
 * [Servizi Offerti](Servizi-Offerti)
+* [Parametri settaggio radio](Parametri-settaggio-radio)
