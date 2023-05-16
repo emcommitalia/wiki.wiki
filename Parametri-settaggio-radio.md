@@ -16,6 +16,12 @@ Parametri per un primo settaggio YAESU FT-991A, ovviamente è da tener presente 
 
 ![](https://github.com/emcommitalia/wiki/blob/main/images/setup-ft991-02.jpg)
 
+![](https://github.com/emcommitalia/wiki/blob/main/images/setup-ft991-03.jpg)
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/setup-ft991-04.jpg)
+
+![](https://github.com/emcommitalia/wiki/blob/main/images/setup-ft991-05.jpg)
+
 ## Yaesu FT-857D
 
 Testo
