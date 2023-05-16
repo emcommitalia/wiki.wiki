@@ -2,18 +2,20 @@ Torna a  [www.emcomm.it](https://www.emcomm.it/)
 
 
 
-Questa pagina riporta i settaggi per i principali radiotrasmettitori.
+Questa pagina riporta i settaggi per i principali ricetrasmettitori.
 
 
 
 
-## Yaesu FT-991
+## Yaesu FT-991A
 
-Testo
+Parametri per un primo settaggio YAESU FT-991A, ovviamente è da tener presente che oltre ai parametri e livelli radio sono da settare quegli del proprio computer.
 
-foto
+https://github.com/emcommitalia/wiki/blob/main/images/setup-ft991-01.jpg
 
-## Yaesu FT-857
+https://github.com/emcommitalia/wiki/blob/main/images/setup-ft991-02.jpg
+
+## Yaesu FT-857D
 
 Testo
 
