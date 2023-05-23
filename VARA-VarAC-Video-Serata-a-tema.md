@@ -1,4 +1,4 @@
-Dall'**ARI** (Associazione Radioamatori Italiani) di **Scandicci **(FI) un incontro sul nuovo protocollo **VARA **e relativi programmi per la comunicazione dati via radio tra Radioamatori sulle bande **HF** o **VHF**.
+Dall'**ARI** (Associazione Radioamatori Italiani) di **Scandicci** (FI) un incontro sul nuovo protocollo **VARA*e relativi programmi per la comunicazione dati via radio tra Radioamatori sulle bande **HF** o **VHF**.
 
 Trasferimento files, posta elettronica, reti per le comunicazioni d'emergenza. 
 
