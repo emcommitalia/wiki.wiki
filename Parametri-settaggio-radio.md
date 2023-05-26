@@ -8,7 +8,7 @@ Questa pagina riporta i settaggi per i principali ricetrasmettitori.
 
 L'installazione del software del driver della porta COM virtuale su un computer rende possibile la comunicazione CAT tramite un cavo USB con la SCU-17 o un ricetrasmettitore compatibile. Ciò consentirà il controllo del computer di TX (PTT, KEY, FSK): e l'interfaccia di ingresso/uscita audio (tranne l'FT-891). La porta COM viene utilizzata anche per aggiornare il firmware del ricetrasmettitore
 
-![](https://github.com/emcommitalia/wiki/blob/main/images/USB_Driver_Installation_Manual_ENG_1610-B0.pdf)
+[Virtual COM Port Driver - Installation Manual](https://github.com/emcommitalia/wiki/blob/main/images/USB_Driver_Installation_Manual_ENG_1610-B0.pdf)
 
 ## Yaesu FT-991A
 
